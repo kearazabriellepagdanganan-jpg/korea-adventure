@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Korea Adventure — The Group Story</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #f7f4ff;
+      --card-bg: rgba(255, 255, 255, 0.5);
+      --accent: #b69cff;
+      --accent2: #ffb3d9;
+      --text-dark: #3b2e63;
+      --gradient: linear-gradient(135deg, #b69cff, #ffb3d9, #ffd8ee);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      overflow-x: hidden;
+    }
+
+    header {
+      padding: 120px 20px;
+      text-align: center;
+      background: var(--gradient);
+      color: white;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      animation: fadeInDown 1.2s ease-in-out forwards;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.2rem;
+      opacity: 0.9;
+      animation: fadeIn 2s ease-in-out forwards;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes fadeInDown {
+      from { transform: translateY(-40px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    .bubble {
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.3);
+      filter: blur(3px);
+      animation: float 8s infinite ease-in-out;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0) }
+      50% { transform: translateY(-40px) }
+      100% { transform: translateY(0) }
+    }
+
+    section {
+      max-width: 900px;
+      margin: 80px auto;
+      padding: 30px;
+      background: var(--card-bg);
+      backdrop-filter: blur(20px);
+      border-radius: 25px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    section h2 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: var(--text-dark);
+    }
+
+    section p {
+      line-height: 1.8;
+      font-size: 1.1rem;
+      color: #5a4a80;
+    }
+
+    .photo-box {
+      margin-top: 40px;
+      padding: 20px;
+      border: 2px dashed var(--accent);
+      background: rgba(255,255,255,0.6);
+      border-radius: 18px;
+      text-align: center;
+      font-size: 1rem;
+      color: var(--text-dark);
+    }
+
+    .photo-box input {
+      margin-top: 15px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 50px 0;
+      color: #7768a8;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="bubble" style="width:120px; height:120px; left:10%; top:20%; animation-delay:0s;"></div>
+    <div class="bubble" style="width:80px; height:80px; left:70%; top:40%; animation-delay:1.5s;"></div>
+    <div class="bubble" style="width:100px; height:100px; left:50%; top:70%; animation-delay:0.7s;"></div>
+
+    <h1>The Korea Adventure</h1>
+    <p>The pastel story of Megan, Keara, Jill, Jullien & Micah ✨</p>
+  </header>
+
+  <section>
+    <h2>🌸 Their Story</h2>
+
+    <p>
+      Megan, Keara, Jill, Jullien, and Micah went to Korea to explore, relax, and have the
+      best time of their lives together.  
+      The moment they arrived, they started their food adventure—biting into warm cheese
+      corndogs, devouring crispy chicken wings, spicy rice cakes, and every Korean street
+      food that made their hearts happy.
+      <br><br>
+      After eating their way through the streets of Seoul, they explored the city’s
+      vibrant spots, wandered through shops, visited aesthetic cafés, and finally
+      attended <b>AESPA’s concert</b>—the highlight of the trip.  
+      And of course… Keara, being the biggest Karina lover, was absolutely thriving.
+      <br><br>
+      After all the laughter, photos, food, music, and unforgettable memories, they lived
+      happily ever after—forever bonded by this perfect Korea trip.
+    </p>
+
+    <div class="photo-box">
+      <strong>📸 Add Their Group Photo Here</strong>
+      <p>You can upload your own picture to make the webpage personal.</p>
+      <input type="file" accept="image/*">
+    </div>
+  </section>
+
+  <footer>
+    Made with 💜 pastel love & friendship energy  
+  </footer>
+
+</body>
+</html>
